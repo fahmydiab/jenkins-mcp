@@ -1,0 +1,11 @@
+{
+  "jenkins": {
+    "command": "python",
+    "args": ["-m", "jenkins_mcp_server.server"],
+    "env": {
+      "JENKINS_URL": "https://your-jenkins-url.com",
+      "JENKINS_USER": "your-username",
+      "JENKINS_TOKEN": "your-api-token"
+    }
+  }
+}
